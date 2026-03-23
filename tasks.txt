@@ -1,0 +1,12 @@
+ID        Title                                                       Description
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1         Atomic Habits                                               Build good habits and break bad ones using small daily improvements.
+2         Deep Work                                                   Learn how to focus deeply and achieve high productivity without distractions.
+3         The Alchemist                                               A story about following dreams and discovering your true purpose.
+4         Rich Dad Poor Dad                                           Compares two mindsets about money and teaches the importance of building assets instead of liabilities.
+5         Think and Grow Rich                                         Based on interviews with successful people, beliefs shape success and how strong desire leads to achievement.
+6         The Power of Now                                            Encourages living fully in the present moment. It helps reduce stress and anxiety by focusing on awareness rather.
+7         Ikigai                                                      Introduces the Japanese concept of finding purpose in life. It combines vocation to achieve happiness and longevity.
+8         Start with Why                                              Explains how successful leaders and organizations inspire others by clearly communicating their purpose.
+9         The Psychology of Money                                     Shows how behavior, emotions, and mindset play a major role in financial success.
+10        Man's Search for Meaning                                    Based on the author’s experiences in Nazi concentration camps, this book teaches how finding meaning can help people.
